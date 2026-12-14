@@ -9,7 +9,7 @@ icon="halo/fire-aura.png~SCALE(88,88)~CROP(9,9,72,72)~BLIT(units/drakes/fire-mel
 forum_auth=true
 title="Voyage of a Drake: an RPG"
 type="campaign"
-version="1.2.0"
+version="1.3.0"
 [feedback]
 	topic_id=45215
 [/feedback]
