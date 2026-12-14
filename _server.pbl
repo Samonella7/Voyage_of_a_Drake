@@ -7,6 +7,7 @@ All feedback welcome on the forums."
 email="samonella7@gmail.com"
 icon="halo/fire-aura.png~SCALE(88,88)~CROP(9,9,72,72)~BLIT(units/drakes/fire-melee-2.png~RC(magenta>orange)~CROP(17,4,55,68))~BLIT(units/human-peasants/peasant-idle-6.png~RC(magenta>teal)~FL()~CROP(17,15,32,44),40,28)~BLIT(units/human-peasants/peasant-ranged.png~FL()~CROP(31,27,5,5),57,40)"
 forum_auth=true
+primary_authors=Samonella
 title="Voyage of a Drake: an RPG"
 type="campaign"
 version="1.3.0"
